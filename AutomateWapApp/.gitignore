@@ -1,0 +1,129 @@
+# Visual Studio
+## Ignore Visual Studio temporary files, build results, and user-specific files
+bin/
+obj/
+Debug/
+Release/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+[Dd]ebug*/
+[Rr]elease*/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.cachefile
+*.csproj.user
+*.vs/
+*.vscode/
+*.idea/
+*.tmp_proj
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+*.dll
+*.exe
+*.pdb
+*.cache
+*.config
+*.xml
+*.nupkg
+*.snk
+*.log
+
+# Test results
+TestResult*/
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+*.xml
+
+# NUnit
+nunit-*.xml
+nunit-*.html
+nunit-*.txt
+*.nunit
+nunit-results/
+
+# FLAUI (Screenshots, videos, logs from automation)
+Screenshots/
+Videos/
+Logs/
+*.png
+*.jpg
+*.jpeg
+*.avi
+*.mp4
+*.webm
+*.log
+*.txt
+
+# NuGet
+packages/
+*.nuget.props
+*.nuget.targets
+NuGet.Config
+*.nupkg
+project.assets.json
+project.nuget.cache
+*.lock.json
+
+# .NET Core / SDK
+*.dll.config
+*.exe.config
+appsettings*.json
+*.json
+
+# Rider (JetBrains)
+.idea/
+*.iml50
+*.iws
+*.ipr
+*.iml
+
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Temporary files
+*~
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# Secrets & Environment
+.env
+.env.local
+secrets/
+*.key
+*.pem
+
+# ReSharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# User-specific files
+*.suo
+*.userprefs
+
+# Build folder for publish
+publish/
